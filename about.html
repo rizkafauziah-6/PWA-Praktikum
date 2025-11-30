@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PWA Example</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#4CAF50">
+</head>
+<body>
+    <nav style="background-color: #213f22; padding: 15px; margin-bottom: 20px; box-shadow: 0 2px 4px rgba(0,0,0,0.1);">
+        <b style="color: white;">Menu:</b> 
+        <a href="index.html" style="color: white; text-decoration: none; font-weight: bold; margin: 0 10px;">Home</a> | 
+        <a href="about.html" style="color: white; text-decoration: none; font-weight: bold; margin: 0 10px;">About</a>
+    </nav>
+
+    <div class="container">
+        <h1 style="color: #152816;">Welcome to My PWA</h1>
+        <p>This is a simple Progressive Web App with <b>Green & White</b> theme.</p>
+        <p><i>Versi: Dengan Notifikasi</i></p>
+        
+        <!-- Tombol untuk meminta izin dan menampilkan notifikasi -->
+        <button onclick="showNotification()" style="background-color: #2f6e31; color: white; border: none; padding: 15px 30px; border-radius: 5px; cursor: pointer; font-size: 16px; margin-top: 20px;">
+            🔔 Tes Notifikasi
+        </button>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
